@@ -11,5 +11,6 @@ const items = [
   { id: 5, title: "Chocolate Chip Cookie", category: "Snacks", price: 2 },
   { id: 6, title: "Grilled Cheese Sandwich", category: "Meals", price: 5 },
   { id: 7, title: "Chicken Wrap", category: "Meals", price: 8 },
-  { id: 8, title: "Veggie Rice Bowl", category: "Meals", price: 9 }
+  { id: 8, title: "Veggie Rice Bowl", category: "Meals", price: 9 },
+  { id: 9, title: "Banana Bread", category: "Snacks", price: 3 }
 ];
